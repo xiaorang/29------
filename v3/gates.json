@@ -1,0 +1,159 @@
+{
+  "version": "1.0",
+  "levels": [
+    {
+      "id": 1,
+      "name": "第一关 - 水果森林",
+      "backgroundColor": "#1a1a2e",
+      "foods": [
+        {
+          "emoji": "🍎",
+          "size": 18
+        },
+        {
+          "emoji": "🍌",
+          "size": 20
+        },
+        {
+          "emoji": "🍇",
+          "size": 18
+        },
+        {
+          "emoji": "🍓",
+          "size": 18
+        },
+        {
+          "emoji": "🍊",
+          "size": 18
+        }
+      ],
+      "smallObstacles": 0,
+      "largeObstacles": 0,
+      "targetScore": 50
+    },
+    {
+      "id": 2,
+      "name": "第二关 - 动物世界",
+      "backgroundColor": "#1b5e20",
+      "foods": [
+        {
+          "emoji": "🐭",
+          "size": 18
+        },
+        {
+          "emoji": "🐰",
+          "size": 18
+        },
+        {
+          "emoji": "🐸",
+          "size": 18
+        },
+        {
+          "emoji": "🐦",
+          "size": 18
+        }
+      ],
+      "smallObstacles": 6,
+      "largeObstacles": 2,
+      "targetScore": 100
+    },
+    {
+      "id": 3,
+      "name": "第三关 - 家电城",
+      "backgroundColor": "#6b400f",
+      "foods": [
+        {
+          "emoji": "📺",
+          "size": 20
+        },
+        {
+          "emoji": "💻",
+          "size": 20
+        },
+        {
+          "emoji": "📱",
+          "size": 18
+        },
+        {
+          "emoji": "⏰",
+          "size": 18
+        },
+        {
+          "emoji": "💡",
+          "size": 18
+        }
+      ],
+      "smallObstacles": 9,
+      "largeObstacles": 3,
+      "targetScore": 100
+    },
+    {
+      "id": 4,
+      "name": "第四关 - 深海秘境",
+      "backgroundColor": "#001f3f",
+      "foods": [
+        {
+          "emoji": "🐙",
+          "size": 22
+        },
+        {
+          "emoji": "🦈",
+          "size": 24
+        },
+        {
+          "emoji": "🐠",
+          "size": 18
+        },
+        {
+          "emoji": "🦑",
+          "size": 20
+        },
+        {
+          "emoji": "🐡",
+          "size": 18
+        },
+        {
+          "emoji": "🦀",
+          "size": 20
+        },
+        {
+          "emoji": "🐚",
+          "size": 18
+        }
+      ],
+      "smallObstacles": 10,
+      "largeObstacles": 4,
+      "targetScore": 120
+    },
+    {
+      "id": 5,
+      "name": "第五关 - 太空探险",
+      "backgroundColor": "#0a0a1a",
+      "foods": [
+        {
+          "emoji": "🚀",
+          "size": 18
+        },
+        {
+          "emoji": "🛸",
+          "size": 18
+        },
+        {
+          "emoji": "🌟",
+          "size": 18
+        },
+        {
+          "emoji": "🪐",
+          "size": 18
+        },
+        {
+          "emoji": "☄️",
+          "size": 18
+        }
+      ],
+      "smallObstacles": 12,
+      "largeObstacles": 5,
+      "targetScore": 150
+    }
+  ]
+}
